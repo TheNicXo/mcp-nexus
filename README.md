@@ -8,14 +8,15 @@ Serveur MCP (Model Context Protocol) local hautement sécurisé développé avec
 
 ```mermaid
 graph TD
-    Client[Client IDE / Cline / Claude Desktop] -->|Transport stdio| Server[FastMCP Server (src/server.py)]
-    Server --> T1[search_notes]
-    Server --> T2[append_log]
-    Server --> T3[fetch_page_md]
-    
-    T1 -.->|Vérification de sécurité| Notes[(ALLOWED_NOTES_DIR)]
-    T2 -.->|Append-only CSV| Logs[(logs.csv)]
-    T3 -.->|Filtre anti-SSRF| Web[(HTTPX Client)]
+    Client["Client IDE (Cline / Claude Desktop)"] -->|Transport stdio| Server["FastMCP Server (src/server.py)"]
+    Server --> T1["search_notes"]
+    Server --> T2["append_log"]
+    Server --> T3["fetch_page_md"]
+
+    T1 -->|Vérification de sécurité| Notes["Notes (ALLOWED_NOTES_DIR)"]
+    T2 -->|Append-only CSV| Logs["Logs (logs.csv)"]
+    T3 -->|Filtre anti-SSRF| Web["Web (HTTPX Client)"]
+
 ```
 
 ---
