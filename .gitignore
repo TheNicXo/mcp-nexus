@@ -8,3 +8,12 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Environment files
+.env
+
+# Data and logs
+data/
+.DS_Store
+src/.DS_Store
+
