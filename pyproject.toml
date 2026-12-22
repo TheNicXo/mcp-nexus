@@ -1,0 +1,17 @@
+[project]
+name = "mcp-nexus"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "NicXo", email = "nicolas.hamtane@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp[cli]<2.0.0",
+    "python-dotenv>=1.2.4",
+]
+package-mode = false
+
+

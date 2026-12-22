@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mcp-nexus": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/nicolaslhonoreyhamtane/mcp-nexus",
+        "python",
+        "src/server.py"
+      ]
+    }
+  }
+}
